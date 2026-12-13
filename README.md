@@ -22,6 +22,14 @@ Works with Claude Code, Cursor, Codex and the other agents the `skills` CLI supp
 
 ## Skills
 
+### Claude Wrapped
+
+Your 2026 in Claude Code.
+
+| Skill | What it does |
+|---|---|
+| [`claude-wrapped`](skills/claude-wrapped) | Turns your Claude Code history into a Wrapped-style story: prompts, late nights, streaks, the bill and your prompter type, with cards to share. Runs on your machine. Nothing is uploaded. |
+
 ### Retro
 
 A late-90s desktop look for fun builds: portfolios, side projects, games, jams, toys. Not for serious production UI.
